@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GeoLab | Geometria Interativa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FUNDO ANIMADO -->
+    <div class="background">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <!-- MENU -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">△</div>
+
+            <div>
+                <strong>Geo<span>Lab</span></strong>
+                <small>MATEMÁTICA</small>
+            </div>
+        </div>
+
+
+        <nav>
+
+            <a href="#inicio" class="active">
+                <span>⌂</span>
+                Início
+            </a>
+
+            <a href="#plana">
+                <span>△</span>
+                Geometria Plana
+            </a>
+
+            <a href="#espacial">
+                <span>◇</span>
+                Geometria Espacial
+            </a>
+
+            <a href="#formulas">
+                <span>π</span>
+                Fórmulas
+            </a>
+
+            <a href="#calculadora">
+                <span>∑</span>
+                Calculadora
+            </a>
+
+            <a href="#quiz">
+                <span>?</span>
+                Quiz
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="progress-box">
+
+                <small>SEU PROGRESSO</small>
+
+                <div class="progress">
+                    <div></div>
+                </div>
+
+                <strong>65% concluído</strong>
+
+            </div>
+
+            <p>GeoLab © 2026</p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- CONTEÚDO -->
+    <main>
+
+
+        <!-- HERO -->
+        <section id="inicio" class="hero">
+
+            <div class="hero-text">
+
+                <div class="badge">
+                    ✦ APRENDA GEOMETRIA DE UM NOVO JEITO
+                </div>
+
+                <h1>
+                    Entenda as formas.
+                    <br>
+                    <span>Domine a geometria.</span>
+                </h1>
+
+                <p>
+                    Explore conceitos, fórmulas e desafios de
+                    Geometria Plana e Espacial através de uma
+                    experiência interativa.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#plana" class="btn main-btn">
+                        Começar estudo →
+                    </a>
+
+                    <a href="#quiz" class="btn outline-btn">
+                        Fazer quiz
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- OBJETO 3D -->
+            <div class="hero-object">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="floating-shape triangle-3d">
+                    ▲
+                </div>
+
+                <div class="floating-shape circle-3d">
+                    ●
+                </div>
+
+                <div class="floating-shape square-3d">
+                    ■
+                </div>
+
+                <div class="floating-shape cube-3d">
+                    ◈
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ESTATÍSTICAS -->
+        <section class="stats">
+
+            <div>
+                <strong>2D</strong>
+                <span>Geometria Plana</span>
+            </div>
+
+            <div>
+                <strong>3D</strong>
+                <span>Geometria Espacial</span>
+            </div>
+
+            <div>
+                <strong>20+</strong>
+                <span>Fórmulas</span>
+            </div>
+
+            <div>
+                <strong>∞</strong>
+                <span>Possibilidades</span>
+            </div>
+
+        </section>
+
+
+        <!-- PLANA -->
+        <section id="plana" class="content-section">
+
+            <div class="section-heading">
+
+                <span>01 / GEOMETRIA</span>
+
+                <h2>Geometria Plana</h2>
+
+                <p>
+                    Estuda figuras que possuem duas dimensões:
+                    comprimento e largura.
+                </p>
+
+            </div>
+
+
+            <div class="geometry-grid">
+
+
+                <!-- TRIÂNGULO -->
+                <article class="geometry-card">
+
+                    <div class="card-number">01</div>
+
+                    <div class="shape triangle-shape"></div>
+
+                    <h3>Triângulo</h3>
+
+                    <p>
+                        Figura formada por três lados e três ângulos.
+                    </p>
+
+                    <div class="formula">
+                        <span>Área</span>
+                        <strong>A = (b × h) / 2</strong>
+                    </div>
+
+                </article>
+
+
+                <!-- QUADRADO -->
+                <article class="geometry-card">
+
+                    <div class="card-number">02</div>
+
+                    <div class="shape square-shape"></div>
+
+                    <h3>Quadrado</h3>
+
+                    <p>
+                        Possui quatro lados iguais e quatro ângulos retos.
+                    </p>
+
+                    <div class="formula">
+                        <span>Área</span>
+                        <strong>A = l²</strong>
+                    </div>
+
+                </article>
+
+
+                <!-- RETÂNGULO -->
+                <article class="geometry-card">
+
+                    <div class="card-number">03</div>
+
+                    <div class="shape rectangle-shape"></div>
+
+                    <h3>Retângulo</h3>
+
+                    <p>
+                        Possui lados opostos iguais e quatro ângulos retos.
+                    </p>
+
+                    <div class="formula">
+                        <span>Área</span>
+                        <strong>A = b × h</strong>
+                    </div>
+
+                </article>
+
+
+                <!-- CÍRCULO -->
+                <article class="geometry-card">
+
+                    <div class="card-number">04</div>
+
+                    <div class="shape circle-shape"></div>
+
+                    <h3>Círculo</h3>
+
+                    <p>
+                        Todos os pontos da circunferência estão à mesma
+                        distância do centro.
+                    </p>
+
+                    <div class="formula">
+                        <span>Área</span>
+                        <strong>A = π × r²</strong>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ESPACIAL -->
+        <section id="espacial" class="content-section dark-area">
+
+            <div class="section-heading">
+
+                <span>02 / GEOMETRIA</span>
+
+                <h2>Geometria Espacial</h2>
+
+                <p>
+                    Agora entramos no mundo das três dimensões:
+                    comprimento, largura e altura.
+                </p>
+
+            </div>
+
+
+            <div class="spatial-layout">
+
+                <div class="big-cube">
+
+                    <div class="cube-face front"></div>
+                    <div class="cube-face back"></div>
+                    <div class="cube-face left"></div>
+                    <div class="cube-face right"></div>
+                    <div class="cube-face top"></div>
+                    <div class="cube-face bottom"></div>
+
+                </div>
+
+
+                <div class="spatial-info">
+
+                    <div class="spatial-item">
+
+                        <span>01</span>
+
+                        <div>
+                            <h3>Cubo</h3>
+
+                            <p>
+                                Possui 6 faces quadradas iguais,
+                                12 arestas e 8 vértices.
+                            </p>
+
+                            <strong>V = a³</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="spatial-item">
+
+                        <span>02</span>
+
+                        <div>
+                            <h3>Cilindro</h3>
+
+                            <p>
+                                Possui duas bases circulares paralelas.
+                            </p>
+
+                            <strong>V = πr²h</strong>
+                        </div>
+
+                    </div>
+
+
+                    <div class="spatial-item">
+
+                        <span>03</span>
+
+                        <div>
+                            <h3>Esfera</h3>
+
+                            <p>
+                                Sólido em que todos os pontos da superfície
+                                estão à mesma distância do centro.
+                            </p>
+
+                            <strong>V = 4πr³ / 3</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FÓRMULAS -->
+        <section id="formulas" class="content-section">
+
+            <div class="section-heading">
+
+                <span>03 / RESUMO</span>
+
+                <h2>Banco de Fórmulas</h2>
+
+                <p>
+                    As principais fórmulas reunidas em um único lugar.
+                </p>
+
+            </div>
+
+
+            <div class="formula-bank">
+
+                <div class="formula-line">
+                    <span>Quadrado</span>
+                    <strong>A = l²</strong>
+                    <small>P = 4l</small>
+                </div>
+
+                <div class="formula-line">
+                    <span>Retângulo</span>
+                    <strong>A = b × h</strong>
+                    <small>P = 2(b+h)</small>
+                </div>
+
+                <div class="formula-line">
+                    <span>Triângulo</span>
+                    <strong>A = b × h / 2</strong>
+                    <small>P = a+b+c</small>
+                </div>
+
+                <div class="formula-line">
+                    <span>Círculo</span>
+                    <strong>A = πr²</strong>
+                    <small>C = 2πr</small>
+                </div>
+
+                <div class="formula-line">
+                    <span>Cubo</span>
+                    <strong>V = a³</strong>
+                    <small>At = 6a²</small>
+                </div>
+
+                <div class="formula-line">
+                    <span>Cilindro</span>
+                    <strong>V = πr²h</strong>
+                    <small>Al = 2πrh</small>
+                </div>
+
+                <div class="formula-line">
+                    <span>Esfera</span>
+                    <strong>V = 4πr³/3</strong>
+                    <small>A = 4πr²</small>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CALCULADORA -->
+        <section id="calculadora" class="content-section calculator-section">
+
+            <div class="section-heading">
+
+                <span>04 / PRÁTICA</span>
+
+                <h2>Calculadora Geométrica</h2>
+
+                <p>
+                    Escolha uma figura, coloque as medidas e veja o resultado.
+                </p>
+
+            </div>
+
+
+            <div class="calculator-box">
+
+                <div class="calculator-top">
+
+                    <label>FIGURA</label>
+
+                    <select id="figure">
+
+                        <option value="square">
+                            Quadrado
+                        </option>
+
+                        <option value="rectangle">
+                            Retângulo
+                        </option>
+
+                        <option value="triangle">
+                            Triângulo
+                        </option>
+
+                        <option value="circle">
+                            Círculo
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div id="fields"></div>
+
+
+                <button id="calculate">
+                    CALCULAR RESULTADO
+                </button>
+
+
+                <div id="answer">
+                    Resultado aparecerá aqui.
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ -->
+        <section id="quiz" class="content-section quiz-section">
+
+            <div class="section-heading">
+
+                <span>05 / DESAFIO</span>
+
+                <h2>Teste seus conhecimentos</h2>
+
+                <p>
+                    Será que você consegue acertar?
+                </p>
+
+            </div>
+
+
+            <div class="quiz-box">
+
+                <div class="quiz-progress">
+
+                    <span id="questionNumber">
+                        Questão 1 de 5
+                    </span>
+
+                    <div>
+                        <div id="quizProgress"></div>
+                    </div>
+
+                </div>
+
+
+                <h3 id="question">
+                    Qual é a área de um quadrado com lado 5 cm?
+                </h3>
+
+
+                <div id="answers" class="answers">
+
+                    <button data-answer="15">
+                        15 cm²
+                    </button>
+
+                    <button data-answer="20">
+                        20 cm²
+                    </button>
+
+                    <button data-answer="25">
+                        25 cm²
+                    </button>
+
+                    <button data-answer="30">
+                        30 cm²
+                    </button>
+
+                </div>
+
+
+                <div id="quizResult"></div>
+
+
+                <button id="nextQuestion" class="next-btn">
+                    Próxima questão →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RODAPÉ -->
+        <footer>
+
+            <div class="footer-logo">
+                Geo<span>Lab</span>
+            </div>
+
+            <p>
+                Geometria Plana e Espacial de forma simples e interativa.
+            </p>
+
+            <div class="footer-line"></div>
+
+            <small>
+                Projeto educacional • 2026
+            </small>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
